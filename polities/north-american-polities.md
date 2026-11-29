@@ -66,7 +66,7 @@ Gold discoveries in Georgia during the 1840s led the federal government to place
 
 The kingdom later became a Crowned State. Cherokee workers and landholders in the cotton region achieved comparatively high levels of wealth, and Cherokee citizens became prominent in federal politics. Gale Saunooke became the first Indigenous American president in 1976.
 
-Modern Cherokee living standards are among the highest of any Indigenous people in the United States. Critics sometimes use the ironic expression “honorary white” to describe the resulting distance between Cherokee elites and poorer western Indigenous communities.
+Modern Cherokee living standards are among the highest of any Indigenous people in the United States. Critics sometimes raise an issue about the resulting distance between Cherokee elites and poorer western Indigenous communities.
 
 ## Cofitachequi Kingdom
 
