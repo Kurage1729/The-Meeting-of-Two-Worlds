@@ -14,7 +14,7 @@ The monarchy also suffered from religious controversy. During the 1830s, a pries
 
 The immediate catalyst was the imperial government's sale of the lower Rio Grande to the United States in 1854. The government argued that it lacked the resources to defend both California and the unstable northeastern frontier. Opponents condemned the decision as the sale of national territory.
 
-Republicans, provincial officers, and anti-government nobles formed a common revolutionary coalition. In 1855, they deposed Tlatoani Tezozomoc, abolished the aristocracy, and proclaimed the First Republic. Cecuiztli Tocal became its first president.
+Republicans, provincial officers, and anti-government nobles formed a common revolutionary coalition. In 1855, they deposed Tlatoani Matlaccoatzin, abolished the aristocracy, and proclaimed the First Republic. Cecuiztli Tocal became its first president.
 
 ## Legacy
 
