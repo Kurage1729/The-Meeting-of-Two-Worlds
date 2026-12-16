@@ -35,10 +35,6 @@ In 1821, Iturbide and the Indigenous noble army cooperated to expel forces loyal
 
 The sale of the lower Rio Grande in 1854 united republicans, provincial military leaders, and anti-government nobles. The [Mexica Republican Revolution](../history/mexica-republican-revolution.md) succeeded in 1855, abolished the nobility, and created the First Republic.
 
-## Political traditions
-
-The imperial faction supported monarchy under the old Mexica imperial house and was closely connected to the noble army. The republican movement drew much of its support from poorer Nahua communities and from Zapotec and Mixtec political networks. These alignments shaped the independence conflict, the fall of the Second Empire, and political competition during the First Republic.
-
 ## War, Pan-Americanism, and the Third Empire
 
 Mexica lost the [American–Mexica War](../history/american-mexica-war.md) of 1866–1871 after French support collapsed. It ceded Texas and California north of the Tehachapi Mountains.
