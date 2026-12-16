@@ -33,13 +33,25 @@ Further wars continued throughout the sixteenth and seventeenth centuries. Tenoc
 
 In 1821, Iturbide and the Indigenous noble army cooperated to expel forces loyal to Spain's constitutional government. They soon fought over the political order of the new country. Cacamatzin defeated Iturbide and proclaimed himself tlatoani in 1822, establishing the First Empire. He was deposed in 1826 and replaced by Chimalpilli of the old imperial house, beginning the Second Empire.
 
-The sale of the lower Rio Grande in 1854 united republicans, provincial military leaders, and anti-government nobles. The [Mexica Republican Revolution](../history/mexica-republican-revolution.md) succeeded in 1855, abolished the nobility, and created the First Republic.
+## The Second Empire
 
-## War, Pan-Americanism, and the Third Empire
+Following the restoration of the imperial dynasty in 1826, Mexica became divided between traditionalists, who promoted Nahuatl and Teoyotl (the traditional Mexica religion), and Westernizers, who favored Spanish and Catholicism. Emperor [Chimalpilli](../people/mexica-rulers.md#chimalpilli) sought to balance these factions and, together with Crown Prince [Matlaccoatzin](../people/mexica-rulers.md#matlaccoatzin), introduced centralizing reforms in 1835.
 
-Mexica lost the [American–Mexica War](../history/american-mexica-war.md) of 1866–1871 after French support collapsed. It ceded Texas and California north of the Tehachapi Mountains.
+Chimalpilli died in 1841, and Matlaccoatzin succeeded him. Although personally popular, the new emperor struggled to maintain stability amid opposition to the colonial-era aristocracy and growing factional rivalries. Following the discovery of gold in California in 1849, he devoted considerable resources to developing and defending the region.
 
-The Mixtec politician Porforio Savi became president in 1882. He was made president for life in 1892 and proclaimed himself tlatoani in 1895, establishing the Third Empire. Savi promoted modernization and Indigenous Pan-Americanism while suppressing political opposition.
+The sale of the lower Rio Grande to the United States in 1854 united republicans, provincial military leaders, and anti-government nobles. The [Mexica Republican Revolution](../history/mexica-republican-revolution.md) succeeded in 1855, deposing Matlaccoatzin, abolishing the nobility, and establishing the First Republic.
+
+## The First Republic
+
+The revolution did not resolve the conflict between traditionalists and Westernizers. In 1858, tensions escalated into the Guerra de Reforma (Reform War). The Westernizers, led by the Zapotec president Bidxiña, eventually emerged victorious, although tensions with conservative Nahua groups persisted.
+
+Seeking to protect the Californian goldfields from American expansion, Bidxiña pursued closer relations with France. This policy eventually led to French support during the [American–Mexica War](../history/american-mexica-war.md) of 1866–1871. Despite initial resistance, Mexica was defeated after France withdrew its support and ceded Texas and California north of the Tehachapi Mountains.
+
+## The Rise of Pan-Americanism and the Third Empire
+
+The defeat in the American–Mexica War intensified ethnic tensions and political instability. Amid growing discontent, [Porforio Savi](../people/porforio-savi.md), a Mixtec military officer and politician, rose to prominence by advocating solidarity among Indigenous peoples and the expulsion of European powers, including the United States, from the Americas. His movement, known as Indigenous Pan-Americanism, attracted support across ethnic boundaries.
+
+Savi became president in 1882. He was made president for life in 1892 and proclaimed himself tlatoani in 1895, establishing the Third Empire. Savi promoted modernization and Indigenous Pan-Americanism while suppressing political opposition.
 
 Mexica entered the First World War on the side of the Central Powers in 1916. Defeat in 1918 ended the Third Empire and established the Second Republic. Reparations and military restrictions destabilized the country during the 1920s and early 1930s.
 
