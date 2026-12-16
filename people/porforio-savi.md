@@ -8,7 +8,7 @@
 | Offices | President of Mexica; president for life; tlatoani of the Third Empire |
 | Political movement | Indigenous Pan-Americanism |
 
-Porforio Savi was a Mixtec military officer, politician, and ruler of Mexica. He was born into a Mixtec family in Oaxaca and served under the Zapotec commander Bidxiña during the American–Mexica War and the instability that followed.
+Porforio Savi was a Mixtec military officer, politician, and ruler of Mexica. He was born into a Mixtec family in Oaxaca and served during the American–Mexica War and the instability that followed.
 
 ## Rise to power
 
