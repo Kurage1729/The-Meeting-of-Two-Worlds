@@ -2117,23 +2117,17 @@ Cacamatzin won the independence civil war and founded the First Empire. See [Cac
 
 ### Chimalpilli
 
-**Lived:** 1778–1835  
-**Reigned:** 1826–1835
+**Lived:** 1765–1841  
+**Reigned:** 1826–1841
 
 Chimalpilli was the twenty-seventh head of the old Mexica imperial house and the first ruler of the Second Empire.
 
-### Unnamed second ruler of the Second Empire
+### Matlaccoatzin
 
-The ruler between Chimalpilli and Tezozomoc has not yet been named.
+**Lived:** 1794-1876
+**Reigned:** 1841–1855
 
-### Tezozomoc
-
-**Lived:** 1801–1862  
-**Reigned:** 1851–1855
-
-Tezozomoc was the third and final ruler of the Second Empire. He was Chimalpilli's younger son and succeeded after the death of his elder brother. His sale of the lower Rio Grande in 1854 helped trigger the Republican Revolution.
-
-Chimalpilli was assassinated during an aristocratic factional struggle when Tezozomoc was thirty-four. Tezozomoc did not inherit immediately because his elder brother first succeeded to the throne; he became tlatoani only after that brother's death.
+Matlaccoatzin was the second and final ruler of the Second Empire. He was Chimalpilli's son and succeeded after the death of his father. His sale of the lower Rio Grande in 1854 helped trigger the Republican Revolution.
 
 ### Porforio Savi
 
