@@ -2123,14 +2123,14 @@ Itzcoatl II recovered Tenochtitlan with Dutch support in 1623. The historical in
 
 Cacamatzin won the independence civil war and founded the First Empire. See [Cacamatzin Chimal](cacamatzin-chimal.md).
 
-### Chimalpilli
+### Chimalpilli (José María Chimalpilli)
 
 **Lived:** 1765–1841  
 **Reigned:** 1826–1841
 
 Chimalpilli was the twenty-seventh head of the old Mexica imperial house and the first ruler of the Second Empire.
 
-### Matlaccoatzin
+### Matlaccoatzin (Miguel Matlaccoatzin)
 
 **Lived:** 1794-1876  
 **Reigned:** 1841–1855
