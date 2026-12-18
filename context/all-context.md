@@ -613,11 +613,11 @@ In 1821, Iturbide and the Indigenous noble army cooperated to expel forces loyal
 
 ## The Second Empire
 
-Following the restoration of the imperial dynasty in 1826, Mexica became divided between traditionalists, who promoted Nahuatl and Teoyotl (the traditional Mexica religion), and Westernizers, who favored Spanish and Catholicism. Emperor [Chimalpilli](../people/mexica-rulers.md#chimalpilli) sought to balance these factions and, together with Crown Prince [Matlaccoatzin](../people/mexica-rulers.md#matlaccoatzin), introduced centralizing reforms in 1835.
+Following the restoration of the imperial dynasty in 1826, Mexica became divided between traditionalists, who promoted Nahuatl and Teoyotl (the traditional Mexica religion), and Westernizers, who favored Spanish and Catholicism. Emperor [Chimalpilli](../people/mexica-rulers.md#chimalpilli) sought to balance these factions and, together with Crown Prince [Oquiztzin](../people/mexica-rulers.md#Oquiztzin), introduced centralizing reforms in 1835.
 
-Chimalpilli died in 1841, and Matlaccoatzin succeeded him. Although personally popular, the new emperor struggled to maintain stability amid opposition to the colonial-era aristocracy and growing factional rivalries. Following the discovery of gold in California in 1849, he devoted considerable resources to developing and defending the region.
+Chimalpilli died in 1841, and Oquiztzin succeeded him. Although personally popular, the new emperor struggled to maintain stability amid opposition to the colonial-era aristocracy and growing factional rivalries. Following the discovery of gold in California in 1849, he devoted considerable resources to developing and defending the region.
 
-The sale of the lower Rio Grande to the United States in 1854 united republicans, provincial military leaders, and anti-government nobles. The [Mexica Republican Revolution](../history/mexica-republican-revolution.md) succeeded in 1855, deposing Matlaccoatzin, abolishing the nobility, and establishing the First Republic.
+The sale of the lower Rio Grande to the United States in 1854 united republicans, provincial military leaders, and anti-government nobles. The [Mexica Republican Revolution](../history/mexica-republican-revolution.md) succeeded in 1855, deposing Oquiztzin, abolishing the nobility, and establishing the First Republic.
 
 ## The First Republic
 
