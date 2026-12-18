@@ -52,12 +52,12 @@ Cacamatzin won the independence civil war and founded the First Empire. See [Cac
 
 Chimalpilli was the twenty-seventh head of the old Mexica imperial house and the first ruler of the Second Empire.
 
-### Matlaccoatzin (Miguel Matlaccoatzin)
+### Oquiztzin (Miguel Oquiztzin)
 
 **Lived:** 1794-1876  
 **Reigned:** 1841–1855
 
-Matlaccoatzin was the second and final ruler of the Second Empire. He was Chimalpilli's son and succeeded after the death of his father. His sale of the lower Rio Grande in 1854 helped trigger the Republican Revolution.
+Oquiztzin was the second and final ruler of the Second Empire. He was Chimalpilli's son and succeeded after the death of his father. His sale of the lower Rio Grande in 1854 helped trigger the Republican Revolution.
 
 ### Porforio Savi
 
