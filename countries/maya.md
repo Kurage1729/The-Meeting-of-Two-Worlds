@@ -62,7 +62,7 @@ Standard Maya is based on the Yucatec language of Tiho. Classical Maya roots wer
 
 - [Standard Maya](../culture/languages.md#standard-maya)
 - [Maya writing](../culture/writing-systems.md#maya-writing)
+- [Maya Noble Houses](maya-families.md)
 - [K’an Chitam](../people/kan-chitam.md)
-- [4 Kimi Incident](../history/4-kimi-incident.md)
 - [Mesoamerican customs](../culture/mesoamerican-customs.md)
 
