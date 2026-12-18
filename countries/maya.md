@@ -22,7 +22,9 @@ Eurasian diseases reached the Maya region in the mid-twelfth century and contrib
 
 The Mexica conquered the divided northern lowlands around 1500 but failed to conquer the highlands after resistance led by the K’iche’ hero Tecún Umán. A lowland rebellion supported by K’iche’ and Spain expelled Mexica rule in the 1540s.
 
-Around 1560, the K’iche’ king formed a united Maya imperial confederation and adopted the title *Kaloomte’*. The state used Classical Maya as its written language and gradually adopted more lowland cultural features. Mayapán was rebuilt as the capital around 1620.
+Around 1560, the K’iche’ king established a united Maya state through a dynastic marriage with the powerful Yucatec noble house of [Tutul Xiu](maya-families.md#tutul-xiu-family). The resulting dynasty united the political traditions of the Guatemalan highlands and the Yucatán lowlands. The king adopted the title *Kaloomte’*. The state used Classical Maya as its written language and gradually incorporated more lowland cultural features.
+
+Mayapán was rebuilt as a ceremonial and religious center, with monumental pyramids inspired by Classic-period Maya architecture. Around 1620, the royal court moved to Maní, which became the political capital, while Mayapán retained its role as the ceremonial center.
 
 ## Spanish campaigns and the Petén kingdom
 
