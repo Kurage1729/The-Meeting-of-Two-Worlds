@@ -6,7 +6,11 @@ The Spanish conquest of the Mexica Empire was a series of wars between 1519 and 
 
 ## First invasion
 
-In 1519, Hernán Cortés advanced toward Tenochtitlan with Totonac and Tlaxcalan allies. He failed to take the capital but retained Veracruz. After Moctezuma II's death, Cuitláhuac reduced tribute, recognized greater local autonomy, and rebuilt the imperial alliance. The Totonacs and Tlaxcalans returned to Mexica allegiance, and Veracruz was recovered during the 1520s.
+In 1519, Hernán Cortés landed at Veracruz and advanced toward Tenochtitlan with Totonac and Tlaxcalan allies. He entered the capital and met Moctezuma II, but the emperor's death in 1520 triggered a political crisis. Cuitláhuac succeeded him, while Cortés and his forces were expelled from Tenochtitlan during the Night of Sorrows.
+
+Cortés reorganized his forces with Indigenous allies and attempted to resume the offensive. However, Cuitláhuac defeated the invading army in a costly campaign, forcing Cortés to withdraw toward Veracruz. Although Spain retained its coastal foothold, the defeat severely weakened its position in central Mexico.
+
+Cuitláhuac subsequently restored the imperial alliance through a series of reforms, reducing tribute and granting greater autonomy to subject states. The Totonacs and Tlaxcalans returned to Mexica allegiance, and Veracruz was recovered during the 1520s.
 
 Spain attempted to retake Veracruz with regular troops in the 1530s but withdrew after failing to obtain sufficient local allies.
 
