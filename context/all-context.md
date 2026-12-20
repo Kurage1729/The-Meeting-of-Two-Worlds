@@ -660,7 +660,7 @@ The sale of the lower Rio Grande to the United States in 1854 united republicans
 
 The revolution did not resolve the conflict between traditionalists and Westernizers. In 1858, tensions escalated into the Guerra de Reforma (Reform War). The Westernizers, led by the Zapotec president Bidxiña, eventually emerged victorious, although tensions with conservative Nahua groups persisted.
 
-Seeking to protect the Californian goldfields from American expansion, Bidxiña pursued closer relations with France. This policy eventually led to French support during the [American–Mexica War](../history/american-mexica-war.md) of 1866–1871. Despite initial resistance, Mexica was defeated after France withdrew its support and ceded Texas and California north of the Tehachapi Mountains.
+Seeking to protect the Californian goldfields from American expansion, Bidxiña pursued closer relations with France. This policy eventually led to French support during the [American–Mexica War](../history/american-mexica-war.md) of 1866–1871. Despite initial resistance, Mexica was defeated after France withdrew its support and ceded the kingdoms of Dinétah, Pequila (Pueblo), and Comancheria, as well as the Californian territories north of the 37th parallel.
 
 ## The Rise of Pan-Americanism and the Third Empire
 
