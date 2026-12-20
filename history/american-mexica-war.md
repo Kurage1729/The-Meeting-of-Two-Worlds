@@ -14,7 +14,7 @@ War began in 1866. French assistance and strong Mexica resistance prevented the 
 
 ## Peace settlement
 
-The United States won the war, but British intervention prevented it from annexing all California. Mexica ceded Texas and California north of the Tehachapi Mountains. The United States also acquired suzerainty over the Pueblo, Diné, and Comanche kingdoms.
+Mexica ceded the Californian territories north of the 37th parallel. The United States also acquired suzerainty over the kingdoms of Dinétah, Pequila (Pueblo), and Comancheria.
 
 American rule in the southwest proved more centralized and intrusive than earlier Mexica rule. Initial support for liberation among some Pueblo communities gave way to resistance. The war's aftermath destabilized Mexica politics and helped create the conditions for Savi's later rise.
 
