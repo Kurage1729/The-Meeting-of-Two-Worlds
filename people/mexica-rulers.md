@@ -59,6 +59,8 @@ Chimalpilli was the twenty-seventh head of the old Mexica imperial house and the
 
 Oquiztzin was the second and final ruler of the Second Empire. He was Chimalpilli's son and succeeded after the death of his father. His sale of the lower Rio Grande in 1854 helped trigger the Republican Revolution.
 
+Although personally popular as a military hero, Oquiztzin was criticized for his political opportunism and inconsistent policies. (partly based on Antonio López de Santa Anna)
+
 ### Porforio Savi
 
 **Lived:** 1841–1921  
