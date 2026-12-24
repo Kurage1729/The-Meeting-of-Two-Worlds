@@ -2159,7 +2159,7 @@ Itzcoatl II recovered Tenochtitlan with Dutch support in 1623. The historical in
 
 ### Cacamatzin Chimal
 
-**Lived:** 1779–1828  
+**Lived:** 1786–1828  
 **Reigned:** 1822–1826
 
 Cacamatzin won the independence civil war and founded the First Empire. See [Cacamatzin Chimal](cacamatzin-chimal.md).
