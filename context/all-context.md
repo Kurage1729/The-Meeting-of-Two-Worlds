@@ -1859,7 +1859,7 @@ The [Andean Federation](../countries/andean-federation.md) established the Sacre
 
 | Category | Information |
 |---|---|
-| Lifespan | 1779–1828 |
+| Lifespan | 1786–1828 |
 | Position | Tlatoani of Mexica, 1822–1826 |
 | Known for | Victory in the independence civil war; founder of the First Empire |
 
