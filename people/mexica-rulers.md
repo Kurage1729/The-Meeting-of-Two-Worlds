@@ -14,19 +14,25 @@ Cuitláhuac responded to the first Spanish invasion by reducing tribute and gran
 
 ### Cuauhtémoc
 
-**Reigned:** 1532–1561
+**Reigned:** 1532–1558
 
 Cuauhtémoc defeated a Spanish attempt to recover Veracruz and became a hero of the First Mexica War.
 
-### Tehuetzquititzin
+### Huanitzin
 
-**Reigned:** 1561–1584
+**Reigned:** 1558–1571
+
+The current setting has not yet established a fuller biography.
+
+### Cecetzin
+
+**Reigned:** 1571–1582
 
 The current setting has not yet established a fuller biography.
 
 ### Tezozomoc
 
-**Reigned:** 1584–1612
+**Reigned:** 1582–1612
 
 After the first fall of Tenochtitlan in 1600, Tezozomoc established a government in exile at Metztitlan.
 
