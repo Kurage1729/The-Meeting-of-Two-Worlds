@@ -1345,13 +1345,14 @@ In the 1540s, Spain used a lowland Maya revolt to renew the war. K’iche’ int
 
 From the 1550s through the 1570s, Spanish forces advanced with allies from the isthmus and the united Maya realm. Mexica cavalry prevented them from taking Tenochtitlan. After the fall of Cusco freed additional Spanish forces, a larger offensive approached the capital during the 1580s and 1590s.
 
-## First fall of Tenochtitlan
+## First fall of Tenochtitlan and formation of the Second Triple Alliance
 
-Tenochtitlan fell in 1600. Emperor Tezozomoc, the imperial family, and the priesthood withdrew toward Metztitlan and maintained a government in exile.
+Tenochtitlan fell in 1600. Emperor [Tezozomoc](../people/mexica-rulers.md) and the imperial court withdrew to Metztitlan, where they established a government in exile. Tarasca and Metztitlan subsequently joined the resistance against Spain.
 
-Between 1621 and 1629, the exiled government allied with the Dutch and recovered the capital. Itzcoatl II entered Tenochtitlan in 1623. Attempts to expel Spain completely failed, leaving three broad zones of power:
+During the 1620s, the three powers formally established the [Second Triple Alliance](second-triple-alliance.md), recognizing the Mexica emperor as their common leader. With Dutch military and technical assistance, the alliance launched a campaign to recover the former imperial capital.
 
-- Mexica controlled the Basin of Mexico, the central plateau, and Michoacán.
+In 1623, Itzcoatl II entered Tenochtitlan, restoring the Mexica imperial court to the city. Attempts to expel Spain completely failed, leaving three broad zones of power:
+- Mexica controlled the Basin of Mexico and the central plateau, while retaining its alliance with Tarasca.
 - Spain controlled Veracruz, eastern Puebla, Oaxaca, and Tehuantepec.
 - The Dutch controlled fortified positions around Tuxpan and Pánuco.
 
