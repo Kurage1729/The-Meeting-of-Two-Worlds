@@ -1475,7 +1475,7 @@ The war limited Vinlandic expansion and established the 48th parallel as the pri
 
 # SOURCE FILE: `history/second-triple-alliance.md`
 
-# New Triple Alliance
+# Second Triple Alliance
 
 [Main page](../index.md) > [Historical events](index.md) > Second Triple Alliance
 
