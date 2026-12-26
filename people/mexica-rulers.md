@@ -34,7 +34,7 @@ The current setting has not yet established a fuller biography.
 
 **Reigned:** 1582–1612
 
-After the first fall of Tenochtitlan in 1600, Tezozomoc established a government in exile at Metztitlan.
+After the first fall of Tenochtitlan in 1600, Tezozomoc established a government in exile at Metztitlan. He ordered the removal of as many codices, royal genealogies, and records of rituals housed in Tenochtitlan as possible, and commissioned their compilation as the *Crónica Mexicáyotl*.
 
 ### Itzcoatl II
 
