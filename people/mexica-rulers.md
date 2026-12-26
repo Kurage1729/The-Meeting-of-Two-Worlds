@@ -22,23 +22,23 @@ Cuauhtémoc defeated a Spanish attempt to recover Veracruz and became a hero of 
 
 **Reigned:** 1558–1571
 
-The current setting has not yet established a fuller biography.
+The current setting has not yet established a fuller biography. (Diego de Alvarado Huanitzin in our world)
 
 ### Cecetzin
 
 **Reigned:** 1571–1582
 
-The current setting has not yet established a fuller biography.
+The current setting has not yet established a fuller biography. (Cristóbal de Guzmán Cecetzin in our world)
 
 ### Tezozomoc
 
-**Reigned:** 1582–1612
+**Reigned:** 1582–1610
 
 After the first fall of Tenochtitlan in 1600, Tezozomoc established a government in exile at Metztitlan. He ordered the removal of as many codices, royal genealogies, and records of rituals housed in Tenochtitlan as possible, and commissioned their compilation as the *Crónica Mexicáyotl*. (Fernando Alvarado Tezozomoc in our world)
 
 ### Itzcoatl II
 
-**Reigned:** 1612–1644
+**Reigned:** 1610–1644
 
 Itzcoatl II recovered Tenochtitlan with Dutch support in 1623. The historical inspiration for the character is Pedro Tesifón de Moctezuma.
 
