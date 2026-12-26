@@ -38,9 +38,33 @@ After the first fall of Tenochtitlan in 1600, Tezozomoc established a government
 
 ### Itzcoatl II
 
-**Reigned:** 1612–1639
+**Reigned:** 1612–1644
 
 Itzcoatl II recovered Tenochtitlan with Dutch support in 1623. The historical inspiration for the character is Pedro Tesifón de Moctezuma.
+
+### Tlacahuepan
+
+**Reigned:** 1644–1680
+
+Son of Itzcoatl II.
+
+### Tzihuacpopoca
+
+**Reigned:** 1680–1691
+
+Nephew of Tlacahuepan, grandson of Itzcoatl II. He was a Xiucoatl, and .
+
+### Ixtlilcuechahuac
+
+**Reigned:** 1691–1692
+
+Son of Tlacahuepan. He died during .
+
+### Cuauhtemoc II (José Maria Cuauhtemoc)
+
+**Reigned:** 1692–1713
+
+Little brother of Tzihuacpopoca. Former xuicoatl.
 
 ## Independent Mexica
 
