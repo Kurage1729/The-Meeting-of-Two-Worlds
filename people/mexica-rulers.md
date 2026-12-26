@@ -2,9 +2,9 @@
 
 [Main page](../index.md) > [People](index.md) > Rulers of Mexica
 
-This list contains the rulers currently established in the setting. Gaps in the succession remain to be developed.
+This list contains the rulers currently established in the setting.
 
-## Late imperial period
+## Triple Alliance period
 
 ### Cuitláhuac
 
@@ -46,25 +46,25 @@ Itzcoatl II recovered Tenochtitlan with Dutch support in 1623. The historical in
 
 **Reigned:** 1644–1680
 
-Son of Itzcoatl II.
+A son of Itzcoatl II.
 
 ### Tzihuacpopoca
 
 **Reigned:** 1680–1691
 
-Nephew of Tlacahuepan, grandson of Itzcoatl II. He was a Xiucoatl, and .
+A nephew of Tlacahuepan, grandson of Itzcoatl II. He was a Xiucoatl before taking the throne.
 
 ### Ixtlilcuechahuac
 
 **Reigned:** 1691–1692
 
-Son of Tlacahuepan. He died during .
+A son of Tlacahuepan. He died during a fierce defensive war in Texcoco lake.
 
-### Cuauhtemoc II (José Maria Cuauhtemoc)
+### Cuauhtemoc II
 
-**Reigned:** 1692–1713
+**Reigned:** 1692–1697
 
-Little brother of Tzihuacpopoca. Former xuicoatl.
+A little brother of Tzihuacpopoca. He was a Xiucoatl, and recommended for a new emperor after the sudden death of the former emperor.
 
 ## Independent Mexica
 
