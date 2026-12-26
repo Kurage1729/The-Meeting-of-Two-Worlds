@@ -642,7 +642,7 @@ During the late fifteenth century, the Mexica made extensive use of wheat for mi
 
 The first Spanish invasion began in 1519. Cortés advanced toward Tenochtitlan with Totonac and Tlaxcalan allies but was defeated, although Spain retained Veracruz. Cuitláhuac responded by reducing tribute and recognizing greater autonomy for subject peoples, winning back the Totonacs and Tlaxcalans and eventually recovering Veracruz.
 
-Further wars continued throughout the sixteenth and seventeenth centuries. Tenochtitlan fell temporarily in 1600, but a government in exile recovered it with Dutch assistance in the 1620s. Spain entered the capital permanently in 1697, ending the empire. For a detailed account, see [Spanish conquest of the Mexica Empire](../history/mexica-conquest.md).
+Further wars continued throughout the sixteenth and seventeenth centuries. Tenochtitlan fell temporarily in 1600, but the exiled imperial court formed the [Second Triple Alliance](../history/second-triple-alliance.md) with Tarasca and Metztitlan. With Dutch assistance, the alliance recovered the capital in 1623. Spain entered Tenochtitlan permanently in 1697, ending the empire. For a detailed account, see [Spanish conquest of the Mexica Empire](../history/mexica-conquest.md).
 
 ## Independence and the empires
 
