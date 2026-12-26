@@ -1,4 +1,4 @@
-# New Triple Alliance
+# Second Triple Alliance
 
 [Main page](../index.md) > [Historical events](index.md) > Second Triple Alliance
 
