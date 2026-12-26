@@ -13,7 +13,6 @@ If you are new to this wiki, I recommend beginning with the [Introduction](intro
 ## Explore the setting
 
 - [World overview](overview.md)
-- [General timeline](timeline.md)
 - [Regions](regions/index.md)
 - [Countries](countries/index.md)
 - [Historical events](history/index.md)
