@@ -2199,7 +2199,7 @@ Cacamatzin won the independence civil war and founded the First Empire. See [Cac
 **Lived:** 1772–1841  
 **Reigned:** 1826–1841
 
-Chimalpilli was the twenty-seventh head of the old Mexica imperial house and the first ruler of the Second Empire.
+Chimalpilli was the twenty-fourth head of the old Mexica imperial house and the first ruler of the Second Empire.
 
 ### Oquiztzin (Antonio Oquiztzin)
 
