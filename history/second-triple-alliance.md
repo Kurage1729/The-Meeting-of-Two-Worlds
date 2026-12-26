@@ -2,17 +2,17 @@
 
 [Main page](../index.md) > [Historical events](index.md) > Second Triple Alliance
 
-The **Second Triple Alliance** (also known as the **New Triple Alliance**) was a political and military alliance formed in the early seventeenth century between the [Mexica](../countries/mexica.md), [Tarasca](../regions/mesoamerica.md), and [Metztitlan](../regions/mesoamerica.md). Led by the exiled Mexica emperor, the alliance united several major Mesoamerican powers against Spanish expansion. With Dutch assistance, it recaptured [Tenochtitlan](../history/mexica-conquest.md) in 1623.
+The **Second Triple Alliance** (also known as the **New Triple Alliance**) was a political and military alliance formed in the early seventeenth century between the Mexica, Tarasca, and Metztitlan. Led by the exiled Mexica emperor, the alliance united several major Mesoamerican powers against Spanish expansion. With Dutch assistance, it recaptured Tenochtitlan in 1623.
 
 Unlike the original Triple Alliance (Aztec Empire), the Second Triple Alliance was not primarily an instrument of imperial expansion. Its members retained substantial political autonomy while recognizing the Mexica emperor as their common leader in the struggle against Spain.
 
 ## Background
 
-Following the reforms of Emperor [Cuitláhuac](../history/mexica-conquest.md) in the 1520s, the Mexica Empire gradually developed into a more decentralized political system. Although this helped preserve the empire against Spanish attempts to exploit internal divisions, powerful subject states increasingly acted independently.
+Following the reforms of Emperor [Cuitláhuac](../people/mexica-rulers.md) in the 1520s, the Mexica Empire gradually developed into a more decentralized political system. Although this helped preserve the empire against Spanish attempts to exploit internal divisions, powerful subject states increasingly acted independently.
 
 During the late sixteenth century, states such as Tarasca had become virtually independent, and their military cooperation with the Mexica emperor was no longer guaranteed.
 
-In 1600, Spanish forces captured [Tenochtitlan](../history/mexica-conquest.md). Emperor Tezozomoc, the imperial family, and the priesthood withdrew to [Metztitlan](../regions/mesoamerica.md), where they established a government in exile. The fall of the imperial capital forced the regional powers to confront Spanish expansion more directly.
+In 1600, Spanish forces captured Tenochtitlan. Emperor Tezozomoc, the imperial family, and the priesthood withdrew to Metztitlan, where they established a government in exile. The fall of the imperial capital forced the regional powers to confront Spanish expansion more directly.
 
 ## Formation of the alliance
 
