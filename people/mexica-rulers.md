@@ -64,7 +64,7 @@ A son of Tlacahuepan. He died during a fierce defensive war in Texcoco lake.
 
 **Reigned:** 1692–1697
 
-A brother of Tzihuacpopoca. He was a Xiucoatl, and recommended for a new emperor after the sudden death of the former emperor.
+The last emperor of Triple Alliance. A brother of Tzihuacpopoca. He was a Xiucoatl, and recommended for a new emperor after the sudden death of the former emperor.
 
 ## Independent Mexica
 
